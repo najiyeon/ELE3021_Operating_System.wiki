@@ -2,7 +2,7 @@
 
 <aside>
 ☁️ 2023-1 Operating System(ELE3021/12300) Project #1
-: Implement simple scheduler on xv6
+<br>: Implement simple scheduler on xv6
 
 Dept. of Computer Science, Hanyang University 2021038122 Jiyeon Na
 
@@ -621,7 +621,7 @@ void            schedulerUnlock(int);**
 ...
 ```
 
-1. Implement a wrapper function to call the function in ***sysproc.c.***
+2. Implement a wrapper function to call the function in ***sysproc.c.***
 
 ***sys_yield***
 
@@ -707,7 +707,7 @@ sys_schedulerUnlock(void)
 }
 ```
 
-1. Register the new system call in ***syscall.h*** and ***syscall.c.***
+3. Register the new system call in ***syscall.h*** and ***syscall.c.***
 
 ***syscall.h***
 
@@ -740,7 +740,7 @@ extern int sys_schedulerUnlock(void);
 [SYS_schedulerUnlock]   sys_schedulerUnlock,
 ```
 
-1. Declare the function in ***user.h.***
+4. Declare the function in ***user.h.***
 
 ```c
 ...
@@ -755,7 +755,7 @@ void schedulerLock(int);
 void schedulerUnlock(int);**
 ```
 
-1. Add a new macro in ***usys.S.***
+5. Add a new macro in ***usys.S.***
 
 ```c
 SYSCALL(yield)
@@ -775,7 +775,7 @@ SYSCALL(schedulerUnlock)
 #define T_UNLOCK      130   // call schedulerUnlock()
 ```
 
-1. In ***trap.c***, add a part that handles interrupts 129 and 130.
+2. In ***trap.c***, add a part that handles interrupts 129 and 130.
 
 ```c
 void
@@ -792,7 +792,7 @@ trap(struct trapframe *tf)
 	  break;
 ```
 
-1. IDT table initialization in ***trap.c.***
+3. IDT table initialization in ***trap.c.***
 
 ```c
 void
