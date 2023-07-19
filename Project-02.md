@@ -831,15 +831,18 @@ $ thread_kill
 
 <img width="631" alt="3" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/1a9c7832-67d8-4c5a-8646-53d2520ace91">
 
+
 **execute &lt;path&gt; &lt;stacksize&gt;**
 
 <img width="634" alt="4" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/2f883224-3dca-4eff-b824-a3a2b30ed353">
+
 
 **kill &lt;pid&gt;**
 
 <img width="634" alt="5" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/548a1d14-217a-45ae-ab95-e6c5f18f89aa">
 
 <img width="636" alt="6" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/d8d393b6-54aa-4d4d-84d6-1630a740116f">
+
 
 ### list
 
