@@ -845,7 +845,7 @@ This is the default mlfq scheduler behavior. You can check that the process move
 
 ## Test2: priority
 
-A process with a higher pid has a **higher priority**. As you can see in the execution result, the higher the priority, the faster scheduling is done in L2, so it ends first. 이를 통해 setPriority() system call과 MLFQ scheduler의 L2 큐의 priority 스케줄링이 잘 작동한다는 것이 확인 가능하다.
+A process with a higher pid has a **higher priority**. As can be observed from the execution results, processes with higher priorities are scheduled faster in L2 and thus finish earlier. This confirms that the `setPriority()` system call and priority scheduling in the L2 queue of the MLFQ scheduler are functioning correctly.
 
 ## Test3: yield
 
