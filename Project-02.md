@@ -819,29 +819,29 @@ $ thread_kill
 
 **list**
 
-<img width="640" alt="1" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/1b299a8b-2583-460a-b93b-efe19f87beec">
+<img width="640" alt="1" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/22b57a18-f5f1-4cc2-bd86-5d8c544fab3d">
 
 
 **exit**
 
-<img width="634" alt="2" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/46ade34d-b87b-454c-adf3-7689fe49a953">
+<img width="634" alt="2" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/c32be578-866b-47a6-8bcf-dab002b2a187">
 
 
 **memlim &lt;pid&gt; &lt;limit&gt;**
 
-<img width="631" alt="3" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/1a9c7832-67d8-4c5a-8646-53d2520ace91">
+<img width="631" alt="3" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/03694b58-7288-49e7-8cfc-88ed4a05e33c">
 
 
 **execute &lt;path&gt; &lt;stacksize&gt;**
 
-<img width="634" alt="4" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/2f883224-3dca-4eff-b824-a3a2b30ed353">
+<img width="634" alt="4" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/3850a9da-43be-42dc-a9a3-c0b532a40f33">
 
 
 **kill &lt;pid&gt;**
 
-<img width="634" alt="5" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/548a1d14-217a-45ae-ab95-e6c5f18f89aa">
+<img width="634" alt="5" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/64e8e2a6-b87d-4568-9468-84aefc50c5cf">
 
-<img width="636" alt="6" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/d8d393b6-54aa-4d4d-84d6-1630a740116f">
+<img width="636" alt="6" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/a68b9a9a-3608-4d52-a5df-0b893be0bd4c">
 
 
 ### list
@@ -889,32 +889,32 @@ The ***kill*** command was also tested by running the zombie program to create a
 
 **thread_test (1)**
 
-<img width="315" alt="7" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/c3b9c6e3-9ece-4ec4-94f8-02683b7411f3">
+<img width="315" alt="7" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/7f78c505-e589-4fe6-94df-2ddd5a53bd2d">
 
 
 **thread_test (2)**
 
-<img width="414" alt="8" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/f6c0a342-7e8f-4c1d-9c9b-0ec757282fcd">
+<img width="759" alt="8" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/47c3b7a8-651d-4924-9857-ca4621d5e459">
 
 
 **thread_test (3)**
 
-<img width="759" alt="9" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/42011c96-5e30-48b6-9ee8-e94107df8e7a">
+<img width="414" alt="9" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/b6bd51ae-c1a1-4d52-b3b5-9f5c08a2348a">
 
 
 **thread_exec**
 
-<img width="239" alt="10" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/2a659513-f3e5-424a-9d58-fbab2b056510">
+<img width="239" alt="10" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/a9b7293e-0dac-46d1-8250-23309f1d706d">
 
 
 **thread_exit**
 
-<img width="450" alt="11" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/69ccfdad-4334-4370-a59b-c17aac6a5144">
+<img width="450" alt="11" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/ac05c8fb-c573-4bfe-8e7d-0066b4da6c66">
 
 
 **thread_kill**
 
-<img width="679" alt="12" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/075970b9-7a00-40e4-988d-118485de7e8f">
+<img width="679" alt="12" src="https://github.com/najiyeon/ELE3021_Operating_System/assets/113894257/d2c380d7-5b87-429e-93dc-daf09fbf63e5">
 
 
 ### **thread_test (1)**
